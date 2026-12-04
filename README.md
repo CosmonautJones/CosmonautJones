@@ -8,6 +8,14 @@ Based in Ypsilanti, Michigan · Open to roles in Michigan or remote
 
 **[Portfolio](https://www.travisjohnjones.com) · [Résumé](https://www.travisjohnjones.com/resume) · [LinkedIn](https://www.linkedin.com/in/travis-john-jones/)**
 
+## Featured build: Cursor Buddy
+
+<a href="https://github.com/CosmonautJones/cursor-buddy-releases"><img src="assets/cursor-buddy.jpg" alt="Cursor Buddy circling a work order, drawing an arrow to it, and sketching the work order flow on a synthetic test page" width="720"></a>
+
+**[Cursor Buddy](https://github.com/CosmonautJones/cursor-buddy-releases)** is a voice and vision AI buddy that lives by your cursor on Windows. Hold Ctrl+Alt, ask out loud, and it talks back while it points at and draws on the thing it's talking about. It runs on your existing ChatGPT plan through the Codex CLI (no API key), keeps speech recognition and voice on your GPU, and asks before any risky step. Coding work goes to background agents, each in its own git worktree, and Buddy checks their results against what you asked.
+
+**[Download for Windows](https://github.com/CosmonautJones/cursor-buddy-releases/releases/latest)** · Electron · Windows 10 and 11
+
 ## Start here
 
 1. **[A read-only way into COBOL](https://www.travisjohnjones.com/work/mcp-cobol-bridge)** · At Global Shop Solutions, I built a security-filtered MCP interface so QA, Support, and engineering could inspect established COBOL business rules without changing them. I wrote documentation and trained teammates. The public case study uses a synthetic example, not employer source code.
